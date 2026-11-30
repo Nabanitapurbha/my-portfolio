@@ -1,0 +1,832 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+.portfolio {
+  min-height: 100vh;
+  background: #fffefa;
+  color: #20202a;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.sidebar {
+  width: 245px;
+  height: 100vh;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background: linear-gradient(160deg, #11111d, #22213f, #34305d);
+  color: white;
+  padding: 32px 27px;
+  text-align: center;
+  z-index: 10;
+  overflow-y: auto;
+}
+
+.logo {
+  font-family: Georgia, serif;
+  font-size: 43px;
+  font-weight: bold;
+  color: #d9a9cf;
+}
+
+.logo-subtitle {
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 3px;
+  color: #c9c2d5;
+}
+
+.profile-circle {
+  width: 150px;
+  height: 150px;
+  border: 1px solid #625879;
+  border-radius: 50%;
+  margin: 35px auto 18px;
+  position: relative;
+  overflow: hidden;
+  background: #25233c;
+}
+
+.profile-circle img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.sparkle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  color: #f1c6e7;
+  font-size: 23px;
+}
+
+.sidebar-name {
+  font-family: Georgia, serif;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.sidebar-role {
+  font-size: 11px;
+  margin-top: 7px;
+  color: #d4c9dc;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  gap: 24px;
+  margin-top: 38px;
+}
+
+.sidebar-menu a {
+  text-decoration: none;
+  color: #eeeaf5;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.sidebar-menu a:hover {
+  color: #e5a8d5;
+  padding-left: 7px;
+}
+
+.sidebar-footer {
+  font-size: 9px;
+  letter-spacing: 2px;
+  line-height: 2;
+  color: #c9bfd8;
+  margin-top: 40px;
+}
+
+.main-area {
+  margin-left: 245px;
+  min-height: 100vh;
+}
+
+.navbar {
+  height: 75px;
+  border-bottom: 1px solid #eee9ed;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  background: #fffefa;
+}
+
+.navbar h3 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  font-size: 19px;
+}
+
+.nav-contact {
+  text-decoration: none;
+  color: #b16e9f;
+  font-size: 22px;
+}
+
+.page-content {
+  padding: 65px 40px;
+}
+
+.hero {
+  min-height: 490px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr 175px;
+  align-items: center;
+  gap: 22px;
+}
+
+.eyebrow {
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #98728f;
+  margin-bottom: 25px;
+}
+
+.hero-text h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 4.2vw, 62px);
+  line-height: 1.08;
+  margin-bottom: 20px;
+}
+
+.hero-text h1 span {
+  color: #a76d98;
+  font-style: italic;
+}
+
+.hero-text h3 {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.intro {
+  max-width: 440px;
+  color: #77747b;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.primary-btn,
+.secondary-btn {
+  padding: 12px 17px;
+  text-decoration: none;
+  font-size: 12px;
+  border-radius: 5px;
+}
+
+.primary-btn {
+  background: #ad78a6;
+  color: white;
+}
+
+.secondary-btn {
+  border: 1px solid #b9a8b5;
+  color: #4e4650;
+}
+
+.hero-quote {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #99909a;
+  margin-top: 35px;
+}
+
+.hero-image-area {
+  position: relative;
+  text-align: center;
+  padding: 20px 0;
+}
+
+.hero-image-frame {
+  width: 100%;
+  height: 330px;
+  border: 1px solid #e6d9e4;
+  padding: 10px;
+  background: #fff;
+  box-shadow: 0 10px 35px #9c78901a;
+  border-radius: 3px;
+}
+
+.hero-image-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.flower {
+  position: absolute;
+  color: #b778a9;
+  z-index: 2;
+}
+
+.flower-one {
+  top: 5px;
+  left: -12px;
+  font-size: 43px;
+}
+
+.flower-two {
+  top: 20px;
+  right: -8px;
+  font-size: 30px;
+}
+
+.flower-three {
+  bottom: 35px;
+  left: -15px;
+  font-size: 32px;
+}
+
+.image-caption {
+  color: #a18a9c;
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.about-card {
+  padding: 15px 10px;
+  color: #77717b;
+  font-size: 11px;
+}
+
+.about-card h3 {
+  font-family: Georgia, serif;
+  color: #9b7194;
+  font-size: 12px;
+  margin-bottom: 25px;
+}
+
+.about-card p {
+  margin-bottom: 12px;
+}
+
+.small-heading {
+  font-size: 9px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 24px;
+  color: #a28a9b;
+}
+
+.interest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.interest-tags span {
+  padding: 5px 8px;
+  background: #f1eaf1;
+  border-radius: 12px;
+  font-size: 9px;
+}
+
+.about-card .dream-title {
+  margin-top: 35px;
+  color: #51445b;
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+.content-section {
+  padding: 65px 0;
+  border-top: 1px solid #eee7ed;
+  max-width: 1000px;
+}
+
+.content-section h2 {
+  font-family: Georgia, serif;
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.content-section h2 span {
+  color: #b47ba8;
+}
+
+.content-section > p:not(.eyebrow) {
+  color: #77747b;
+  line-height: 1.9;
+  font-size: 14px;
+  max-width: 750px;
+}
+
+.skill-grid,
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.skill-card,
+.project-card,
+.education-item {
+  background: #fff;
+  border: 1px solid #eee4ed;
+  padding: 22px;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px #5b35500a;
+}
+
+.skill-card {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.project-card span {
+  font-size: 30px;
+}
+
+.project-card h3,
+.education-item h3 {
+  margin: 12px 0;
+  font-family: Georgia, serif;
+}
+
+.project-card p,
+.education-item p {
+  font-size: 13px;
+  color: #77747b;
+  line-height: 1.7;
+}
+
+.education-item {
+  margin-bottom: 15px;
+}
+
+.contact-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 550px;
+  margin-top: 25px;
+}
+
+.contact-section input,
+.contact-section textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #e5d9e4;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 13px;
+  background: white;
+}
+
+.contact-section button {
+  border: none;
+  background: #ad78a6;
+  color: white;
+  padding: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+@media (max-width: 1100px) {
+  .hero {
+    grid-template-columns: 1fr 0.8fr;
+  }
+
+  .about-card {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 750px) {
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    padding: 20px;
+  }
+
+  .profile-circle {
+    width: 110px;
+    height: 110px;
+    margin: 20px auto;
+  }
+
+  .sidebar-menu {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin-top: 25px;
+  }
+
+  .sidebar-footer {
+    margin-top: 20px;
+  }
+
+  .main-area {
+    margin-left: 0;
+  }
+
+  .navbar {
+    padding: 0 20px;
+  }
+
+  .page-content {
+    padding: 35px 22px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero-image-area {
+    max-width: 330px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .about-card {
+    display: block;
+  }
+
+  .skill-grid,
+  .project-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 450px) {
+  .skill-grid,
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
+  }
+}
+
+.right-panel {
+  width: 230px;
+  min-width: 230px;
+  padding: 25px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.right-card {
+  padding: 16px;
+  background: rgba(180, 130, 170, 0.08);
+  border-radius: 12px;
+  border: 1px solid rgba(180, 130, 170, 0.2);
+}
+
+.right-card h4 {
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #a56b91;
+  margin-bottom: 12px;
+}
+
+.right-card p {
+  font-size: 12px;
+  line-height: 1.8;
+  color: #777;
+}
+
+.right-quote {
+  padding: 15px;
+  color: #9d6d91;
+}
+
+.right-quote h3 {
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
+}
+
+.right-quote p {
+  font-size: 11px;
+  color: #888;
+  margin-top: 10px;
+}
+
+@media (max-width: 1000px) {
+  .right-panel {
+    display: none;
+  }
+}
+
+/* RIGHT CREATIVE PANEL */
+
+.portfolio {
+  display: flex;
+  align-items: stretch;
+}
+
+.main-area {
+  flex: 1;
+  min-width: 0;
+}
+
+.right-panel {
+  width: 190px;
+  min-width: 190px;
+  padding: 85px 12px 25px;
+  background: #fffdfd;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  color: #555;
+}
+
+.panel-heading {
+  background: #f1e5ef;
+  color: #9d648e;
+  padding: 12px 9px;
+  border-radius: 8px;
+  font-size: 10px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.panel-section h4 {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #a77b99;
+  margin-bottom: 12px;
+}
+
+.panel-section p {
+  font-size: 11px;
+  color: #777;
+  margin: 10px 0;
+}
+
+.interest-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.interest-tags span {
+  background: #f2e8f1;
+  color: #946b8e;
+  padding: 6px 9px;
+  border-radius: 15px;
+  font-size: 10px;
+}
+
+.panel-quote {
+  margin-top: 5px;
+  padding: 10px 3px;
+}
+
+.quote-flower {
+  color: #bd83a8;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.panel-quote h3 {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-style: italic;
+  color: #9c718e;
+  margin: 5px 0;
+}
+
+.panel-quote p {
+  font-size: 10px;
+  line-height: 1.7;
+  color: #888;
+}
+
+.panel-decoration {
+  color: #c18bad;
+  font-size: 22px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+@media (max-width: 1000px) {
+  .right-panel {
+    display: none;
+  }
+}
+
+/* Baby Pink Theme - Keep Left Sidebar Unchanged */
+
+.main-area {
+  background: #fff0f5;
+}
+
+.main-area .content-section {
+  background: #fff0f5;
+}
+
+.main-area h1,
+.main-area h2,
+.main-area h3 {
+  color: #633d52;
+}
+
+.main-area p {
+  color: #725b68;
+}
+
+.main-area .project-card,
+.main-area .skill-card {
+  background: #ffe4ee;
+  border: 1px solid #f5c6d8;
+  border-radius: 14px;
+}
+
+.main-area .project-card:hover,
+.main-area .skill-card:hover {
+  background: #ffd6e5;
+}
+
+.main-area button {
+  background: #e89ab8;
+  color: white;
+  border: none;
+}
+
+.main-area button:hover {
+  background: #d978a0;
+}
+
+/* Pink Creative Studio */
+
+.right-panel {
+  background: #fff0f5;
+  padding: 25px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  gap: 20px;
+  overflow-y: auto;
+}
+
+.creative-card,
+.dream-card,
+.mood-card,
+.idea-card,
+.love-card,
+.dream-board,
+.pink-sticker {
+  background: #ffe4ee;
+  border: 1px solid #f3bfd2;
+  border-radius: 20px;
+  padding: 22px 17px;
+  text-align: center;
+  box-shadow: 0 5px 18px rgba(190, 110, 145, 0.08);
+}
+
+.flower-decoration {
+  color: #d879a0;
+  font-size: 27px;
+  margin: 8px 0;
+}
+
+.small-label,
+.dream-card span,
+.idea-card span {
+  color: #b66c8c;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.creative-card h2 {
+  color: #a94f78;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  margin: 5px 0;
+}
+
+.creative-card p,
+.dream-card p,
+.idea-card p {
+  color: #866477;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.dream-card {
+  background: #fff8fb;
+}
+
+.dream-card h3,
+.idea-card h3 {
+  color: #a94f78;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  margin: 10px 0;
+}
+
+.mood-card h3,
+.love-card h3,
+.dream-board h3 {
+  color: #a94f78;
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.mood-tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.mood-tags span {
+  background: #fff8fb;
+  color: #a45e7d;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.idea-card {
+  background: #fff8fb;
+}
+
+.love-card {
+  text-align: left;
+}
+
+.love-card p {
+  color: #805d70;
+  font-size: 12px;
+  padding: 7px 0;
+  border-bottom: 1px dashed #edbfd0;
+}
+
+.dream-board {
+  background: #fbd8e6;
+  text-align: left;
+}
+
+.dream-item {
+  color: #80566c;
+  font-size: 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed #e8aec5;
+}
+
+.pink-sticker {
+  background: #f8cddd;
+}
+
+.pink-sticker span {
+  color: #c65e8b;
+  font-size: 32px;
+}
+
+.pink-sticker p {
+  color: #956078;
+  font-size: 12px;
+}
+
+.pink-sticker h3 {
+  color: #994d70;
+  font-size: 16px;
+}
+
+.bottom-flowers {
+  text-align: center;
+  color: #d879a0;
+  font-size: 24px;
+  padding: 10px;
+}
+
+
+
+
+
+
